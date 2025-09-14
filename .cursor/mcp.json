@@ -1,0 +1,9 @@
+{
+  "mcpServers": {
+    "mcp-user-profile": {
+      "command": "/Users/.../mcp_servers/devenv/bin/python",
+      "args": ["/Users/.../mcp_servers/devenv/user_profile.py"],
+      "cwd": "/Users/.../mcp_servers/devenv"
+    }
+  }
+}
