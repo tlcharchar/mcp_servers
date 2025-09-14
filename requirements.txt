@@ -1,0 +1,19 @@
+# MCP User Profile Server Dependencies
+
+# Core MCP framework
+mcp>=1.14.0
+
+# MCP CLI tools
+mcp[cli]>=1.14.0
+
+# Data manipulation and analysis
+pandas>=2.3.0
+
+# FastMCP server (included with mcp package)
+# fastmcp is part of the mcp package
+
+# Additional dependencies that may be needed
+# (These are typically included with Python standard library)
+# json - built-in
+# os - built-in  
+# typing - built-in

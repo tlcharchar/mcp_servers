@@ -1,0 +1,10 @@
+# Ignore tudo
+*
+
+# Exceto esses arquivos/pastas
+!.gitignore
+!README.md
+!requirements.txt
+!user_profile.py
+!.cursor/
+!data/
